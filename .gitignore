@@ -1,0 +1,14 @@
+# Secrets & environment
+.env
+
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Runtime state & usage logs
+state.json
+usage_log.csv
+subscriptions.opml
+youtube_channels.json
